@@ -49,14 +49,14 @@ Its particle demo needs a separate WASM build; see the project's setup instructi
 Revision: `e949359257e49c6ac54d2c33076bd9b21ee44c97`
 
 
-<details><summary>2026-12-30T17:10:11.706700+00:00: exit 0, 0.004s</summary>
+<details><summary>2026-12-31T17:23:00.866456+00:00: exit 0, 0.004s</summary>
 
 <pre>$ git init -q
 </pre>
 </details>
 
 
-<details><summary>2026-12-30T17:10:11.710265+00:00: exit 0, 0.565s</summary>
+<details><summary>2026-12-31T17:23:00.870184+00:00: exit 0, 0.264s</summary>
 
 <pre>$ git fetch --depth=1 https://github.com/ddelvalfraire/postscript-interpreter.git e949359257e49c6ac54d2c33076bd9b21ee44c97
 From https://github.com/ddelvalfraire/postscript-interpreter
@@ -64,48 +64,48 @@ From https://github.com/ddelvalfraire/postscript-interpreter
 </details>
 
 
-<details><summary>2026-12-30T17:10:12.275058+00:00: exit 0, 0.016s</summary>
+<details><summary>2026-12-31T17:23:01.134587+00:00: exit 0, 0.016s</summary>
 
 <pre>$ git checkout --detach FETCH_HEAD
 HEAD is now at e949359 docs: add development section and fix markdownlint warnings</pre>
 </details>
 
 
-<details><summary>2026-12-30T17:10:12.290787+00:00: exit 0, 0.003s</summary>
+<details><summary>2026-12-31T17:23:01.150341+00:00: exit 0, 0.001s</summary>
 
 <pre>$ bun --version
 1.4.4</pre>
 </details>
 
 
-<details><summary>2026-12-30T17:10:12.294292+00:00: exit 0, 0.214s</summary>
+<details><summary>2026-12-31T17:23:01.151796+00:00: exit 0, 0.164s</summary>
 
 <pre>$ bun install --frozen-lockfile --ignore-scripts
 bun install v1.4.4 (38afee6c8)
 
-37 packages installed [168.00ms]</pre>
+37 packages installed [131.00ms]</pre>
 </details>
 
 
-<details><summary>2026-12-30T17:10:12.508851+00:00: exit 0, 0.066s</summary>
+<details><summary>2026-12-31T17:23:01.316245+00:00: exit 0, 0.115s</summary>
 
 <pre>$ bun test
-(pass) loop output via =/== &gt; for loop prints 1..3 via = [0.04ms]
-(pass) loop output via =/== &gt; forall on array prints via == [0.05ms]
-(pass) loop output via =/== &gt; repeat prints a fixed message [0.05ms]
-(pass) execstackoverflow &gt; linearly-growing recursion hits estack limit [0.04ms]
-(pass) execstackoverflow &gt; tail recursion hits step limit, not estack [0.05ms]
+(pass) putinterval &gt; type mismatch (string ← array) [0.02ms]
+(pass) putinterval &gt; typecheck on int target [0.02ms]
+(pass) putinterval &gt; stackunderflow [0.02ms]
+(pass) cause chaining &gt; length on empty stack chains underlying error [0.06ms]
+(pass) cause chaining &gt; get on empty stack chains underlying error [0.03ms]
 
 ::endgroup::
 
  737 pass
  0 fail
  1050 expect() calls
-Ran 737 tests across 21 files. [61.00ms]</pre>
+Ran 737 tests across 21 files. [70.00ms]</pre>
 </details>
 
 
-<details><summary>2026-12-30T17:10:12.575536+00:00: exit 0, 0.033s</summary>
+<details><summary>2026-12-31T17:23:01.431706+00:00: exit 0, 0.033s</summary>
 
 <pre>$ bun run packages/interpreter/profile-render.ts banner.ps
  C 590 40
@@ -127,14 +127,14 @@ Ran 737 tests across 21 files. [61.00ms]</pre>
 Revision: `2e0076e4ca40224f21c388ac471b1d92507c9519`
 
 
-<details><summary>2026-12-30T17:10:12.636889+00:00: exit 0, 0.004s</summary>
+<details><summary>2026-12-31T17:23:01.479382+00:00: exit 0, 0.004s</summary>
 
 <pre>$ git init -q
 </pre>
 </details>
 
 
-<details><summary>2026-12-30T17:10:12.640496+00:00: exit 0, 0.965s</summary>
+<details><summary>2026-12-31T17:23:01.482935+00:00: exit 0, 0.716s</summary>
 
 <pre>$ git fetch --depth=1 https://github.com/ddelvalfraire/Quanta.git 2e0076e4ca40224f21c388ac471b1d92507c9519
 From https://github.com/ddelvalfraire/Quanta
@@ -142,28 +142,28 @@ From https://github.com/ddelvalfraire/Quanta
 </details>
 
 
-<details><summary>2026-12-30T17:10:13.605849+00:00: exit 0, 0.164s</summary>
+<details><summary>2026-12-31T17:23:02.198752+00:00: exit 0, 0.165s</summary>
 
 <pre>$ git checkout --detach FETCH_HEAD
 HEAD is now at 2e0076e docs: humanize README and drop schema-drift section (#54)</pre>
 </details>
 
 
-<details><summary>2026-12-30T17:10:13.769942+00:00: exit 0, 0.016s</summary>
+<details><summary>2026-12-31T17:23:02.363381+00:00: exit 0, 0.008s</summary>
 
 <pre>$ cargo --version
 cargo 1.99.1 (5f94df478 2026-08-27)</pre>
 </details>
 
 
-<details><summary>2026-12-30T17:10:13.785707+00:00: exit 0, 0.016s</summary>
+<details><summary>2026-12-31T17:23:02.371426+00:00: exit 0, 0.016s</summary>
 
 <pre>$ rustc --version
 rustc 1.99.1 (58cf8f9c3 2026-10-13)</pre>
 </details>
 
 
-<details><summary>2026-12-30T17:10:13.801366+00:00: exit 0, 21.351s</summary>
+<details><summary>2026-12-31T17:23:02.387049+00:00: exit 0, 16.287s</summary>
 
 <pre>$ cargo test --locked -p quanta-core-rs
 test slo_apply_delta_20f ... ignored
